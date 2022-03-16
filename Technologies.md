@@ -23,7 +23,7 @@ Avantages :
 Pour le développement de mon application, je me suis porté sur React-Native qui est un complément de React fonctionnant de façon plus ou moin similaire.
 Le fait d'utiliser React-Native a pour moi été évident quant au fait qu'il fonctionne de manière similaire à React et offre également une intégration complète, que ce soit sur iOs ou Android.
 
-* Backend
+# Backend
 Pour ce qui concerne le développement de mon Backend, je me suis porté vers Django. J'avais décidé depuis le début d'utiliser un framework Python, langage avec lequel je me sens le plus à l'aise et que j'utilise au quotidien dans le cadre de mon stage.<br>
 Très bien documenté et relativement simple d'utilisation, cette technologie me semble être un excellent moyen d'implémenter toutes les demandes du client.<br>
 Mon choix aurait également pû se porter sur Flask qui est également un autre framework Python mais j'ai décidé d'utiliser Django car toutes les dépendances nécessaires à son bon fonctionnement sont directement importées avec le framework, chose qui n'est pas le cas avec Flask.<br>
@@ -34,3 +34,9 @@ Avantages :
 * Très utilisé avec React et React Native,
 * Django Rest facilitant l'implémentation de l'API,
 * Fonctionne avec la majorité des bases de données (PosgreSql, MySql, Sqlite).
+
+# Base de données
+## Développement
+Lors de la phase de développement, je compte utiliser la base de données Sqlite auto-générée et proposée par Django. Celle-ci me permettra de gérer facilement mes datas mais sur le long terme cette solution ne pourra pas être conservée pour des raisons de sécurité.
+## Production
+Lorsque le projet sera mis en production, je compte utiliser une base de données de type MySql hébergée par OVH, offrant ainsi une sécurité certaine à mes informations.
