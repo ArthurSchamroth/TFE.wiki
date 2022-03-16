@@ -8,7 +8,8 @@ Voici les différentes maquettes que je compte utiliser pour ce projet, il s'agi
 <br><br>
 ## Page d'inscription et de connexion
 ### Page permettant la connexion ou l'inscription sur le site du kiné.
-
+![RegistrationPage](https://user-images.githubusercontent.com/49406566/158612812-85353fe1-10ec-47be-9687-6a0eb2606146.PNG)
+![PageConnexion](https://user-images.githubusercontent.com/49406566/158612816-38125fb6-fb69-493a-965e-aee12c913337.PNG)
 ## Page de rendez-vous (Patient)
 ### Page permettant la prise de rendez-vous, à domicile ou au cabinet, avec le kiné ainsi que de visualiser ses prochains.
 
