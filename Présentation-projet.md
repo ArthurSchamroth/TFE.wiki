@@ -1,0 +1,6 @@
+# Présentation générale
+Dans le cadre de ce TFE, je vais réaliser une application Web full responsive.<br> 
+Cette application Web sera consacrée d'une part à la présentation générale du kiné, sa façon de travailler. Les visiteurs pourront également y retrouver différents avis dans une section consacrée à cet effet. Le kiné cherche d'une première part à être référencé sur internet.<br>
+Mais également permettre au kiné et aux patient de gagner du temps, c'est-à-dire que nous retrouverons sur cette site une gestion de prises de rendez-vous, une gestion des différents patients plus simple, la mise en place et la visualisation simplifiée des différents suivis pour les patients, ... <br>
+En parallèle à cela, une application mobile sera également mise en place, cette application mobile permettra aux patients de facilement avoir accès aux différentes ressources envoyées par le kiné, que ce soit des vidéos d'exercices, des conseils, des commentaires, ... mais également pour facilement visualiser leurs prochains rendez-vous. Le kiné pourra quant à lui également avoir accès à ces prochains rendez-vous mais également pouvoir facilement accéder aux trajets lorsqu'il se rendra à des séances à domicile. 
+
