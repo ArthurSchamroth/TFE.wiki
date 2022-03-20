@@ -1,0 +1,4 @@
+L'objectif dans cette application est de donner plus de visibilité au kiné, ces cibles sont bien évidemment des patients à la recherche d'un kiné. <br>
+Ces patients sont à la recherche d'un kiné dans leur proximité, qui propose des services à domicile (dans la mesure du possible).<br>
+Tous patients à la recherche d'un kiné pourront dans un premier temps se renseigner sur la façon de faire du kiné, de visualiser des avis afin de se faire leur propre avis avant de rentrer en contact avec celui-ci.<br>
+L'utilisateur cible est également le kiné car, par le biais de cette site web, il économisera beaucoup de temps et d'énergie, pour tout ce qui concerne la gestion de prise de rendez-vous, la gestion des différentes adresses auxquelles il doit se rendre pour les rendez-vous à domicile, ... 
