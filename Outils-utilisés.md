@@ -9,6 +9,11 @@ Pour le développement de mon backend, c'est-à-dire mes API, la mise en place e
 Pour ce qui concerne le fonctionnement de mon API, je souhaite pouvoir tester cette dernière sans forcément devoir d'abord mettre en place le frontend lié à celle-ci. Pour ce faire, j'ai décidé d'utiliser l'outil Postman qui propose de tester des requêtes API, que ce soit en méthode GET, POST, PUT, DELETE, ... Tous les types de requête y sont testables et c'est sans nul doute l'un des meilleurs outils pour tester ses APIs avant la mise en place du frontend.
 ## Visualisation et gestion des datas pendant la phase de développement
 Le framework Django propose dans ces projets la mise en place automatique d'une base de données de type sqlite, parfait pour se lancer dans la production du projet, cette base de données peut même s'avérer pratique et utilisable dans le domaine de la production à petite échelle.<br>
-Pour ce qui concerne la visualisation des datas présents sur cette base de données, Django met en place de façon autonome un frontend présentant ces différents éléments, une fois le premier utilisateur créé en ligne de commande, il y est très facile de visualiser ses données.
+Pour ce qui concerne la visualisation des datas présents sur cette base de données, Django met en place de façon autonome un frontend présentant ces différents éléments, une fois le premier utilisateur créé en ligne de commande, il y est très facile de visualiser ses données et de les gérer.
 
 # Gestion du frontend
+## Éditeur de code
+Pour la gestion de la partie frontend de ce projet, j'ai décidé d'utiliser l'éditeur Visual Studio Code qui est un excellent éditeur proposant bon nombre d'extensions afin d'optimiser au maximum les différents projets envisageables.
+
+## Visualisation sur téléphone
+En ce qui concerne la visualisation de l'application sur téléphone, j'ai décidé d'utiliser l'application "Expo Go" qui est une application fonctionnant avec la technologie React Native. Il suffit de lancer une commande dans le terminal qui va générer un QR Code, il suffit de le scanner avec l'application et l'application générée s'ouvrira alors et sera mise à jour en temps réel, offrant ainsi un gain de temps certain.  
