@@ -39,4 +39,4 @@ Avantages :
 ## Développement
 Lors de la phase de développement, je compte utiliser la base de données Sqlite auto-générée et proposée par Django. Celle-ci me permettra de gérer facilement mes datas mais sur le long terme cette solution ne pourra pas être conservée pour des raisons de sécurité.
 ## Production
-Lorsque le projet sera mis en production, je compte utiliser une base de données de type MySql hébergée par OVH, offrant ainsi une sécurité certaine à mes informations.
+Lorsque le projet sera mis en production, je compte utiliser une base de données de type PostgreSql hébergée par Azure, offrant ainsi une sécurité certaine à mes informations.
